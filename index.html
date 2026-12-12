@@ -5,21 +5,80 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MOHAVEX.DIGITAL</title>
   <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0b1f3a;
-      color: #ffffff;
-      text-align: center;
-      padding: 60px 20px;
-    }
-    h1 { color: #d4af37; font-size: 28px; }
-    p { font-size: 18px; }
+    :root { --bleu:#0b1f3a; --bleu2:#12305a; --or:#d4af37; --turq:#1fb6a6; --blanc:#ffffff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,sans-serif; background:var(--bleu); color:var(--blanc); line-height:1.5; }
+    header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; padding:14px 16px; background:var(--bleu2); position:sticky; top:0; }
+    .logo { font-weight:bold; font-size:20px; letter-spacing:1px; }
+    .logo span { color:var(--or); }
+    nav a { color:var(--blanc); text-decoration:none; margin-left:12px; font-size:14px; }
+    .hero { text-align:center; padding:60px 20px; }
+    .hero h1 { font-size:28px; margin:0 0 12px; }
+    .hero h1 span { color:var(--or); }
+    .hero p { font-size:16px; opacity:.9; max-width:520px; margin:0 auto 24px; }
+    .btn { display:inline-block; background:var(--or); color:#000; padding:14px 26px; border-radius:30px; text-decoration:none; font-weight:bold; }
+    .btn2 { background:transparent; border:2px solid var(--turq); color:var(--turq); margin-left:8px; }
+    section { padding:40px 16px; }
+    h2 { text-align:center; color:var(--or); margin-top:0; }
+    .cards { display:flex; flex-wrap:wrap; gap:16px; justify-content:center; }
+    .card { background:var(--bleu2); border-radius:16px; padding:22px; width:100%; max-width:340px; border-top:4px solid var(--turq); }
+    .card.vip { border-top-color:var(--or); }
+    .card h3 { margin:0 0 6px; }
+    .prix { font-size:26px; font-weight:bold; color:var(--or); margin:0 0 12px; }
+    .card ul { padding-left:18px; margin:0 0 16px; }
+    footer { text-align:center; padding:24px 16px; background:var(--bleu2); font-size:13px; opacity:.9; }
   </style>
 </head>
 <body>
-  <h1>MOHAVEX.DIGITAL</h1>
-  <p>Bienvenue sur notre nouvelle plateforme.</p>
-  <p>Site en construction.</p>
+
+<header>
+  <div class="logo">MOHAVEX<span>.DIGITAL</span></div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#abonnements">Abonnements</a>
+    <a href="connexion.html">Connexion</a>
+    <a href="inscription.html">Inscription</a>
+  </nav>
+</header>
+
+<div class="hero" id="accueil">
+  <h1>Bienvenue sur <span>MOHAVEX.DIGITAL</span></h1>
+  <p>Votre plateforme de business numérique : réseau professionnel, formations, missions et affiliation.</p>
+  <a class="btn" href="inscription.html">S'inscrire gratuitement</a>
+  <a class="btn btn2" href="connexion.html">Connexion</a>
+</div>
+
+<section id="abonnements">
+  <h2>Nos abonnements</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>STARTER</h3>
+      <p class="prix">2 300 FCFA</p>
+      <ul>
+        <li>Annuaire professionnel</li>
+        <li>Réseau VCF</li>
+        <li>Missions de base</li>
+        <li>Découverte du réseau</li>
+      </ul>
+      <a class="btn" href="inscription.html">Choisir STARTER</a>
+    </div>
+    <div class="card vip">
+      <h3>VIP</h3>
+      <p class="prix">5 175 FCFA</p>
+      <ul>
+        <li>Formations spécialisées</li>
+        <li>Marketplace</li>
+        <li>Contenus numériques</li>
+        <li>Développement des compétences</li>
+      </ul>
+      <a class="btn" href="inscription.html">Choisir VIP</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 MOHAVEX.DIGITAL — Tous droits réservés.
+</footer>
+
 </body>
 </html>
